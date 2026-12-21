@@ -1,28 +1,58 @@
 .outerbox{
-    border: 2px solid black;
-    padding: 10px;
-    height:100%;
-    width:100%;
+   display: grid;
+    height:350px;
+    width:1050px;
+    grid-template-columns:repeat(4,1fr);
+    border:4px solid rgb(0, 0, 0);
 }
 .Innerbox{
-     display: inline-block;
-   }
-.innerbox{
-    border: 20px solid black;
+    border-radius: 10px;
+    border: 4px solid rgba(112, 9, 73, 0.3);;
     padding: 10px;
-    height:100%;
-    width:100%; 
+    height:300px;
+    width:300px; 
     margin: 10px;
+    text-align:center;
 }
 .innerbox2{
-    border: 20px solid black;
-    padding: 10px;
-    height:100%;
-    width:100%;
+    border: 4px solid rgba(112, 9, 73, 0.3);
+    height:300px;
+    width:300px;
+    margin: 10px;
+    text-align:center;
+
 }
 .innerbox3{
-    border: 20px solid black;
+    border: 4px solid rgba(112, 9, 73, 0.3);
     padding: 10px;
-    height:100%;
-    width:100%;
+    height:300px;
+    width:300px;
+    margin: 10px;
+    text-align:center;
+}
+.avatar{
+
+width: 76px;
+
+height: 76px;
+
+margin: 0 auto 18px;
+
+border-radius: 50%;
+
+background-color: #6fbaf0;
+
+color: #1f0b67;
+
+display: flex;
+
+align-items: center;
+
+justify-content: center;
+
+FONT-SIZE: 25px;
+
+font-weight: 900;
+
+letter-spacing: 0.5px;
 }
