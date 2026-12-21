@@ -59,11 +59,3 @@ body {
   color: #555555;
   line-height: 1.45;
 }
-
-
-@media (max-width: 850px) {
-  .container {
-    flex-wrap: wrap;
-    padding: 25px;
-  }
-}
