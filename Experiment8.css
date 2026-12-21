@@ -1,0 +1,28 @@
+.outerbox{
+    border: 2px solid black;
+    padding: 10px;
+    height:100%;
+    width:100%;
+}
+.Innerbox{
+     display: inline-block;
+   }
+.innerbox{
+    border: 20px solid black;
+    padding: 10px;
+    height:100%;
+    width:100%; 
+    margin: 10px;
+}
+.innerbox2{
+    border: 20px solid black;
+    padding: 10px;
+    height:100%;
+    width:100%;
+}
+.innerbox3{
+    border: 20px solid black;
+    padding: 10px;
+    height:100%;
+    width:100%;
+}
